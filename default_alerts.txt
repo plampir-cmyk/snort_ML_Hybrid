@@ -1,0 +1,275 @@
+--------------------------------------------------
+o")~   Snort++ 3.12.2.0
+--------------------------------------------------
+Loading /etc/snort/snort.lua:
+Loading snort_defaults.lua:
+Finished snort_defaults.lua:
+	dce_http_server
+	ftp_server
+	ips
+	socks
+	ssh
+	binder
+	wizard
+	appid
+	js_norm
+	file_policy
+	http2_inspect
+	http_inspect
+	ftp_data
+	ftp_client
+	smtp
+	port_scan
+	gtp_inspect
+	dce_http_proxy
+	dce_udp
+	dce_tcp
+	dce_smb
+	s7commplus
+	opcua
+	modbus
+	mms
+	active
+	alerts
+	daq
+	decode
+	host_cache
+	host_tracker
+	network
+	packets
+	process
+	search_engine
+	iec104
+	dnp3
+	cip
+	stream
+	stream_ip
+	stream_icmp
+	stream_udp
+	stream_user
+	back_orifice
+	imap
+	telnet
+	ssl
+	references
+	classifications
+	sip
+	rpc_decode
+	pop
+	normalizer
+	netflow
+	dns
+	arp_spoof
+	stream_file
+	stream_tcp
+	file_inspect
+	output
+	hosts
+Finished /etc/snort/snort.lua:
+Loading file_inspect.rules_file:
+Loading file_magic.rules:
+Finished file_magic.rules:
+Finished file_inspect.rules_file:
+--------------------------------------------------
+ips policies rule stats
+              id  loaded  shared enabled    file
+               1     219       0     219    /etc/snort/snort.lua
+--------------------------------------------------
+rule counts
+       total rules loaded: 219
+               text rules: 219
+            option chains: 219
+            chain headers: 1
+--------------------------------------------------
+service rule counts          to-srv  to-cli
+                  file_id:      219     219
+                    total:      219     219
+--------------------------------------------------
+fast pattern groups
+                to_server: 1
+                to_client: 1
+--------------------------------------------------
+search engine (ac_bnfa)
+                instances: 2
+                 patterns: 438
+            pattern chars: 2602
+               num states: 1832
+         num match states: 392
+             memory scale: KB
+             total memory: 71.2812
+           pattern memory: 19.6484
+        match list memory: 28.4375
+        transition memory: 22.9453
+appid: MaxRss diff: 3072
+appid: patterns loaded: 300
+--------------------------------------------------
+pcap DAQ configured to read-file.
+Commencing packet processing
+Retry queue interval is: 200 ms
+++ [0] Test_dataset.pcap
+-- [0] Test_dataset.pcap
+--------------------------------------------------
+Packet Statistics
+--------------------------------------------------
+daq
+                    pcaps: 1
+                 received: 201896
+                 analyzed: 201896
+                    allow: 201896
+                 rx_bytes: 13600872
+--------------------------------------------------
+codec
+                    total: 201898      	(100.000%)
+                    other: 1           	(  0.000%)
+                 discards: 71673       	( 35.500%)
+                      arp: 88          	(  0.044%)
+                      eth: 201898      	(100.000%)
+                    icmp4: 4240        	(  2.100%)
+                 icmp4_ip: 2240        	(  1.109%)
+                    icmp6: 5           	(  0.002%)
+                     igmp: 5           	(  0.002%)
+                     ipv4: 201800      	( 99.951%)
+                     ipv6: 9           	(  0.004%)
+            ipv6_hop_opts: 5           	(  0.002%)
+                      tcp: 195297      	( 96.731%)
+                      udp: 2256        	(  1.117%)
+--------------------------------------------------
+Module Statistics
+--------------------------------------------------
+ac_full
+                 searches: 5043
+                  matches: 19588
+                    bytes: 441911
+--------------------------------------------------
+appid
+                  packets: 130136
+        processed_packets: 18776
+          ignored_packets: 111360
+           total_sessions: 3888
+       service_cache_adds: 6
+             bytes_in_use: 1008
+             items_in_use: 6
+--------------------------------------------------
+arp_spoof
+                  packets: 88
+--------------------------------------------------
+back_orifice
+                  packets: 1136
+--------------------------------------------------
+binder
+              raw_packets: 111447
+                new_flows: 3833
+          service_changes: 2264
+                 inspects: 115280
+--------------------------------------------------
+detection
+                 analyzed: 201896
+--------------------------------------------------
+dns
+                  packets: 1120
+                 requests: 1120
+             dns_over_udp: 1120
+--------------------------------------------------
+normalizer
+          test_tcp_ts_nop: 2265
+--------------------------------------------------
+port_scan
+                  packets: 201809
+                 trackers: 24
+--------------------------------------------------
+stream
+                    flows: 3833
+             total_prunes: 1376
+idle_prunes_proto_timeout: 324
+             flows_closed: 1052
+        ip_timeout_prunes: 1
+       tcp_timeout_prunes: 2
+       udp_timeout_prunes: 319
+      icmp_timeout_prunes: 2
+          no_flow_tcp_rst: 52176
+         no_flow_unwanted: 59182
+--------------------------------------------------
+stream_icmp
+                 sessions: 4
+                      max: 4
+                  created: 4
+                 released: 4
+--------------------------------------------------
+stream_ip
+                 sessions: 3
+                      max: 3
+                  created: 3
+                 released: 3
+              total_bytes: 128
+              total_frags: 6
+            current_frags: 2
+              reassembled: 2
+           trackers_added: 2
+           trackers_freed: 2
+         trackers_cleared: 2
+       trackers_completed: 2
+           nodes_inserted: 6
+            nodes_deleted: 6
+        reassembled_bytes: 116
+         fragmented_bytes: 384
+--------------------------------------------------
+stream_tcp
+                 sessions: 3268
+                      max: 3268
+                  created: 3268
+                 released: 3268
+                 timeouts: 50
+             instantiated: 3268
+                   setups: 3268
+                 restarts: 2264
+             syn_trackers: 3268
+              segs_queued: 2265
+            segs_released: 2265
+                segs_used: 1
+          rebuilt_packets: 1
+            rebuilt_bytes: 18
+          server_cleanups: 1
+                     syns: 3268
+                     rsts: 1004
+          rsts_ok_rfc5961: 3
+              rsts_ack_ok: 1000
+                     fins: 2264
+                 max_segs: 1
+                max_bytes: 624
+ flush_on_asymmetric_flow: 1
+         asymmetric_flows: 2265
+--------------------------------------------------
+stream_udp
+                 sessions: 558
+                      max: 558
+                  created: 563
+                 released: 563
+                 timeouts: 5
+              total_bytes: 52302
+--------------------------------------------------
+tcp
+        bad_tcp4_checksum: 70553
+--------------------------------------------------
+udp
+        bad_udp4_checksum: 1120
+--------------------------------------------------
+wizard
+                tcp_scans: 2265
+                 tcp_hits: 2265
+                udp_scans: 4
+               udp_misses: 4
+--------------------------------------------------
+Appid Statistics
+--------------------------------------------------
+detected apps and services
+              Application: Services   Clients    Users      Payloads   Misc       Referred  
+                  unknown: 6          559        0          0          0          0         
+--------------------------------------------------
+Summary Statistics
+--------------------------------------------------
+timing
+                  runtime: 00:00:00
+                  seconds: 0.214034
+                 pkts/sec: 943289
+                Mbits/sec: 508
+o")~   Snort exiting
