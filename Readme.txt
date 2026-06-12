@@ -4,6 +4,8 @@ LAB REPRODUCIBILITY GUIDE
 
 This guide outlines how to regenerate the lab environment, attacks, and detection pipeline.
 
+The IPs used should be changed according to your machine.
+
 --- PHASE 1: ENVIRONMENT SETUP & TRAFFIC GENERATION ---
 1. Deploy two VMs on a Host-Only network adapter:
    - Attacker Node: Kali Linux (192.168.207.130)
